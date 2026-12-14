@@ -1,0 +1,46 @@
+# https-github.com-new
+OrderCheck BD online order verification platform
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OrderCheck BD</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f2f6fc;color:#172b4d}
+header{background:#0756b9;color:white;padding:22px;text-align:center}
+header h1{margin:0;font-size:27px}
+header p{margin:8px 0 0}
+main{max-width:500px;margin:35px auto;padding:15px}
+.card{background:white;padding:25px;border-radius:14px;box-shadow:0 4px 18px #0001}
+h2{text-align:center;color:#0756b9}
+input{width:100%;padding:14px;border:1px solid #ccd5e2;border-radius:8px;font-size:16px;margin:12px 0}
+button{width:100%;padding:14px;background:#0756b9;color:white;border:0;border-radius:8px;font-size:17px;font-weight:bold}
+#result{margin-top:20px;text-align:center;font-weight:bold}
+footer{text-align:center;color:#68778d;padding:25px}
+</style>
+</head>
+<body>
+<header>
+<h1>OrderCheck BD</h1>
+<p>Online Order Verification Platform</p>
+</header>
+<main>
+<div class="card">
+<h2>অর্ডার যাচাই করুন</h2>
+<p>আপনার Order ID লিখে অর্ডারের তথ্য যাচাই করুন।</p>
+<input id="orderId" placeholder="আপনার Order ID লিখুন">
+<button onclick="checkOrder()">Verify Order</button>
+<div id="result"></div>
+</div>
+</main>
+<footer>© 2026 OrderCheck BD</footer>
+<script>
+function checkOrder(){
+document.getElementById("result").innerText=
+"অর্ডার যাচাইয়ের ডাটাবেজ এখনো সংযুক্ত করা হয়নি।";
+}
+</script>
+</body>
+</html>
